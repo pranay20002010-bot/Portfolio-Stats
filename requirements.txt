@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+matplotlib
+openpyxl
+msoffcrypto-tool
+yfinance
+reportlab
+python-pptx
+altair
